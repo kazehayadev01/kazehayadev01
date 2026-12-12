@@ -12,30 +12,36 @@
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/user.svg?color=%2338bdf8" height="24" align="top" /> About Me
+<p><img src="https://api.iconify.design/lucide/user.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;ABOUT ME</b></p>
+<hr>
 
 <table align="center">
   <tr>
-    <td><img src="https://api.iconify.design/lucide/bot.svg?color=%2338bdf8" width="18" align="top" /> <b>Fokus</b></td>
+    <td align="center"><img src="https://api.iconify.design/lucide/bot.svg?color=%2338bdf8" width="22" /></td>
+    <td><b>Fokus</b></td>
     <td>Bot WhatsApp dengan JavaScript & Node.js</td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/sprout.svg?color=%2338bdf8" width="18" align="top" /> <b>Belajar</b></td>
+    <td align="center"><img src="https://api.iconify.design/lucide/sprout.svg?color=%2338bdf8" width="22" /></td>
+    <td><b>Belajar</b></td>
     <td>API, database, dan deployment</td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/handshake.svg?color=%2338bdf8" width="18" align="top" /> <b>Kolaborasi</b></td>
+    <td align="center"><img src="https://api.iconify.design/lucide/handshake.svg?color=%2338bdf8" width="22" /></td>
+    <td><b>Kolaborasi</b></td>
     <td>Terbuka untuk proyek open source</td>
   </tr>
   <tr>
-    <td><img src="https://api.iconify.design/lucide/zap.svg?color=%2338bdf8" width="18" align="top" /> <b>Motto</b></td>
+    <td align="center"><img src="https://api.iconify.design/lucide/zap.svg?color=%2338bdf8" width="22" /></td>
+    <td><b>Motto</b></td>
     <td>Bikin sesuatu yang berguna, satu commit sehari</td>
   </tr>
 </table>
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2338bdf8" height="24" align="top" /> Tech Stack
+<p><img src="https://api.iconify.design/lucide/wrench.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;TECH STACK</b></p>
+<hr>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=js,nodejs,git,github,linux,bash,vscode,npm&theme=dark" />
@@ -43,18 +49,21 @@
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%2338bdf8" height="24" align="top" /> Featured Projects
+<p><img src="https://api.iconify.design/lucide/rocket.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;FEATURED PROJECTS</b></p>
+<hr>
 
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/package.svg?color=%2338bdf8" width="22" align="top" /> <a href="https://github.com/kazehayadev01/raidenx-baileys">raidenx-baileys</a></h3>
-      <p>Bot WhatsApp berbasis Baileys dengan JavaScript & Node.js.</p>
-      <img src="https://img.shields.io/github/languages/top/kazehayadev01/raidenx-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
-      <img src="https://img.shields.io/github/last-commit/kazehayadev01/raidenx-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
+      <p><img src="https://api.iconify.design/lucide/package.svg?color=%2338bdf8" width="22" align="absmiddle" /> <a href="https://github.com/kazehayadev01/raidenx-baileys"><b>raidenx-baileys</b></a></p>
+      <p>Baileys modifikasi untuk bot WhatsApp dengan JavaScript & Node.js.</p>
+      <img src="https://img.shields.io/npm/v/@kazehayadev1/raidenx-baileys?style=flat-square&color=CB3837&labelColor=0f2027&logo=npm" />
+      <img src="https://img.shields.io/npm/dt/@kazehayadev1/raidenx-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
+      <br>
+      <a href="https://www.npmjs.com/package/@kazehayadev1/raidenx-baileys"><img src="https://img.shields.io/badge/npm-raidenx--baileys-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><img src="https://api.iconify.design/lucide/package.svg?color=%2338bdf8" width="22" align="top" /> <a href="https://github.com/kazehayadev01/kurosaki-baileys">kurosaki-baileys</a></h3>
+      <p><img src="https://api.iconify.design/lucide/package.svg?color=%2338bdf8" width="22" align="absmiddle" /> <a href="https://github.com/kazehayadev01/kurosaki-baileys"><b>kurosaki-baileys</b></a></p>
       <p>Modded Baileys v7: interactive message, album, newsletter, VoIP, multi-session, dan security guard.</p>
       <img src="https://img.shields.io/npm/v/kurosaki-baileys?style=flat-square&color=CB3837&labelColor=0f2027&logo=npm" />
       <img src="https://img.shields.io/npm/dt/kurosaki-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
@@ -66,7 +75,8 @@
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/activity.svg?color=%2338bdf8" height="24" align="top" /> GitHub Stats
+<p><img src="https://api.iconify.design/lucide/activity.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;GITHUB STATS</b></p>
+<hr>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=kazehayadev01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" />
@@ -79,7 +89,8 @@
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/trending-up.svg?color=%2338bdf8" height="24" align="top" /> Contribution Activity
+<p><img src="https://api.iconify.design/lucide/trending-up.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;CONTRIBUTION ACTIVITY</b></p>
+<hr>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/38bdf8/kazehayadev01" width="100%" />
@@ -87,7 +98,8 @@
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/quote.svg?color=%2338bdf8" height="24" align="top" /> Quote of the Day
+<p><img src="https://api.iconify.design/lucide/quote.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;QUOTE OF THE DAY</b></p>
+<hr>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
@@ -95,7 +107,8 @@
 
 <br>
 
-## <img src="https://api.iconify.design/lucide/link.svg?color=%2338bdf8" height="24" align="top" /> Connect With Me
+<p><img src="https://api.iconify.design/lucide/link.svg?color=%2338bdf8" height="24" align="absmiddle" /> <b>&nbsp;CONNECT WITH ME</b></p>
+<hr>
 
 <p align="center">
   <a href="https://github.com/kazehayadev01"><img src="https://img.shields.io/badge/GitHub-0f2027?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -104,6 +117,6 @@
   <a href="https://instagram.com/qwerty276_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
-<p align="center"><img src="https://api.iconify.design/lucide/star.svg?color=%2338bdf8" width="16" align="top" /> <i>Kasih star kalau ada proyekku yang berguna</i></p>
+<p align="center"><img src="https://api.iconify.design/lucide/star.svg?color=%2338bdf8" width="16" align="absmiddle" /> <i>Kasih star kalau ada proyekku yang berguna</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%" />
