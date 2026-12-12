@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Kazehaya&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=JavaScript%20%7C%20Bot%20Developer&descAlignY=63&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kazehaya&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=JavaScript%20%7C%20Bot%20Developer&descAlignY=58&descSize=20" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&height=40&lines=Building+WhatsApp+bots+%F0%9F%A4%96;Writing+clean+JavaScript+%E2%9A%A1;Learning+something+new+every+day;Open+to+collaborate+%F0%9F%9A%80" />
@@ -38,21 +38,31 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,git,github,linux,bash,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,git,github,linux,bash,vscode,npm&theme=dark" />
 </p>
 
 <br>
 
 ## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/kazehayadev01/raidenx-baileys">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kazehayadev01&repo=raidenx-baileys&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
-  </a>
-  <a href="https://github.com/kazehayadev01/kurosaki-baileys">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=kazehayadev01&repo=kurosaki-baileys&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kazehayadev01/raidenx-baileys">📦 raidenx-baileys</a></h3>
+      <p>Bot WhatsApp berbasis Baileys dengan JavaScript & Node.js.</p>
+      <img src="https://img.shields.io/github/languages/top/kazehayadev01/raidenx-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
+      <img src="https://img.shields.io/github/last-commit/kazehayadev01/raidenx-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kazehayadev01/kurosaki-baileys">📦 kurosaki-baileys</a></h3>
+      <p>Modded Baileys v7: interactive message, album, newsletter, VoIP, multi-session, dan security guard.</p>
+      <img src="https://img.shields.io/npm/v/kurosaki-baileys?style=flat-square&color=CB3837&labelColor=0f2027&logo=npm" />
+      <img src="https://img.shields.io/npm/dt/kurosaki-baileys?style=flat-square&color=38bdf8&labelColor=0f2027" />
+      <br>
+      <a href="https://www.npmjs.com/package/kurosaki-baileys"><img src="https://img.shields.io/badge/npm-kurosaki--baileys-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
 
 <br>
 
@@ -69,18 +79,10 @@
 
 <br>
 
-## 🏆 Trophies
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kazehayadev01&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
-
-<br>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kazehayadev01&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=38bdf8&point_color=ffffff&area=true" width="100%" />
+  <img src="https://ghchart.rshah.org/38bdf8/kazehayadev01" width="100%" />
 </p>
 
 <br>
@@ -97,6 +99,7 @@
 
 <p align="center">
   <a href="https://github.com/kazehayadev01"><img src="https://img.shields.io/badge/GitHub-0f2027?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://www.npmjs.com/~kazehayadev1"><img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
   <a href="https://wa.me/6281549501054"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
   <a href="https://instagram.com/qwerty276_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
